@@ -204,7 +204,7 @@ aggregate_functions:
             value: "DECIMAL<P, S>"
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "DECIMAL?<38,S>"
@@ -217,7 +217,7 @@ aggregate_functions:
             value: "DECIMAL<P,S>"
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<DECIMAL<38,S>,i64>"
@@ -253,7 +253,7 @@ aggregate_functions:
             value: "DECIMAL<P, S>"
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "DECIMAL<38,S>"

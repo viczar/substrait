@@ -1054,7 +1054,7 @@ aggregate_functions:
             value: i8
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64?
@@ -1064,7 +1064,7 @@ aggregate_functions:
             value: i16
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64?
@@ -1074,7 +1074,7 @@ aggregate_functions:
             value: i32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64?
@@ -1084,7 +1084,7 @@ aggregate_functions:
             value: i64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64?
@@ -1094,7 +1094,7 @@ aggregate_functions:
             value: fp32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: fp64?
@@ -1104,7 +1104,7 @@ aggregate_functions:
             value: fp64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: fp64?
@@ -1120,7 +1120,7 @@ aggregate_functions:
             value: i8
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64
@@ -1130,7 +1130,7 @@ aggregate_functions:
             value: i16
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64
@@ -1140,7 +1140,7 @@ aggregate_functions:
             value: i32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64
@@ -1150,7 +1150,7 @@ aggregate_functions:
             value: i64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: i64
@@ -1160,7 +1160,7 @@ aggregate_functions:
             value: fp32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: fp64
@@ -1170,7 +1170,7 @@ aggregate_functions:
             value: fp64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: fp64
@@ -1183,7 +1183,7 @@ aggregate_functions:
             value: i8
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<i64,i64>"
@@ -1193,7 +1193,7 @@ aggregate_functions:
             value: i16
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<i64,i64>"
@@ -1203,7 +1203,7 @@ aggregate_functions:
             value: i32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<i64,i64>"
@@ -1213,7 +1213,7 @@ aggregate_functions:
             value: i64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<i64,i64>"
@@ -1223,7 +1223,7 @@ aggregate_functions:
             value: fp32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<fp64,i64>"
@@ -1233,7 +1233,7 @@ aggregate_functions:
             value: fp64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: DECLARED_OUTPUT
         decomposable: MANY
         intermediate: "STRUCT<fp64,i64>"
@@ -1336,7 +1336,7 @@ aggregate_functions:
             value: i8
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: MIRROR
         decomposable: MANY
         intermediate: i64
@@ -1346,7 +1346,7 @@ aggregate_functions:
             value: i16
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: MIRROR
         decomposable: MANY
         intermediate: i64
@@ -1356,7 +1356,7 @@ aggregate_functions:
             value: i32
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: MIRROR
         decomposable: MANY
         intermediate: i64
@@ -1366,7 +1366,7 @@ aggregate_functions:
             value: i64
         options:
           overflow:
-            values: [ SILENT, SATURATE, ERROR ]
+            values: [ SILENT, ERROR ]
         nullability: MIRROR
         decomposable: MANY
         intermediate: i64
