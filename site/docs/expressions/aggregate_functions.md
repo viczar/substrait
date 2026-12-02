@@ -24,3 +24,8 @@ When binding an aggregate function, the binding must include the following addit
 | Phase    | Describes the input type of the data: [INITIAL_TO_INTERMEDIATE, INTERMEDIATE_TO_INTERMEDIATE, INITIAL_TO_RESULT, INTERMEDIATE_TO_RESULT] describing what portion of the operation is required. For functions that are NOT decomposable, the only valid option will be INITIAL_TO_RESULT. |
 | Ordering | Zero or more ordering keys along with key order (ASC\|DESC\|NULL FIRST, etc.), declared similar to the sort keys in an `ORDER BY` relational operation. If no sorts are specified, the records are not sorted prior to being passed to the aggregate function. |
 
+## Decomposable Aggregation
+
+An aggregate function marked `decomposable: ONE` or `decomposable: MANY` may be evaluated by partitioning a group's input records, computing an intermediate value per partition (`INITIAL_TO_INTERMEDIATE`), optionally combining intermediates (`INTERMEDIATE_TO_INTERMEDIATE` for `MANY`), and finalizing the result (`INTERMEDIATE_TO_RESULT`).
+
+Declaring a function as decomposable permits multi-phase evaluation, but does not require bit-identical behavior across all partitionings when intermediate accumulation is non-associative or bounded by the `intermediate` type (for example, floating-point accumulation or fixed-width arithmetic that can overflow or saturate). In such cases, intermediate rounding, saturation, or overflow errors may depend on input order and partitioning even when `Ordered` is `false`.
